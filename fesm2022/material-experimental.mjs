@@ -1,6 +1,6 @@
 import { Version } from '@angular/core';
 
-const VERSION = new Version('22.3.0+sha-42852a4');
+const VERSION = new Version('22.3.2+sha-5e742fe');
 
 export { VERSION };
 //# sourceMappingURL=material-experimental.mjs.map
