@@ -38,7 +38,7 @@ class MatMenuBar extends CdkMenuBar {
     exportAs: ["matMenubar"],
     usesInheritance: true,
     ngImport: i0,
-    template: "<ng-content></ng-content>\n",
+    template: "<ng-content />\n",
     styles: ["\n"],
     encapsulation: i0.ViewEncapsulation.None
   });
@@ -70,7 +70,7 @@ i0.ɵɵngDeclareClassMetadata({
         provide: MENU_STACK,
         useClass: MenuStack
       }],
-      template: "<ng-content></ng-content>\n"
+      template: "<ng-content />\n"
     }]
   }]
 });
@@ -122,7 +122,7 @@ class MatMenuBarItem extends CdkMenuItem {
     exportAs: ["matMenubarItem"],
     usesInheritance: true,
     ngImport: i0,
-    template: "<ng-content></ng-content>\n",
+    template: "<ng-content />\n",
     styles: ["\n"],
     encapsulation: i0.ViewEncapsulation.None
   });
@@ -149,7 +149,7 @@ i0.ɵɵngDeclareClassMetadata({
         provide: CdkMenuItem,
         useExisting: MatMenuBarItem
       }],
-      template: "<ng-content></ng-content>\n"
+      template: "<ng-content />\n"
     }]
   }]
 });
